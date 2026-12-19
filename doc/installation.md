@@ -8,7 +8,7 @@ The CoCoSim toolbox (CoCoSim.mltbx) contains Linux and macOS binaries for the ba
 
 The following video explains how to install and start CoCoSim: 
 
-[![Installation](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/installation.png)](http://milner.cs.uiowa.edu/cocosim/installation.mp4)
+[![Installation](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/installation.png)](https://coco-team.github.io/cocosim/videos/installation.mp4)
 
 The latest version of CoCoSim depends on the [Kind 2](https://github.com/kind2-mc/kind2) model checker. Kind 2 binaries for Linux and macOS are provided in the toolbox. Alternatively, CoCoSim can run Kind 2 remotely as a [web service](#kind2-web-service) or locally as a [Docker](#docker) image. Please note that Kind 2 binaries are not available for Windows. 
 
@@ -21,13 +21,13 @@ The latest version of CoCoSim depends on the [Kind 2](https://github.com/kind2-m
 
 The following video explains how to configure CoCoSim to use the Kind 2 web service:
 
-[![Kind2 web service](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/kind2WebService.PNG)](http://milner.cs.uiowa.edu/cocosim/kind2WebService.mp4)
+[![Kind2 web service](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/kind2WebService.PNG)](https://coco-team.github.io/cocosim/videos/kind2WebService.mp4)
 
 ### Docker
 
 The following video explains how to install and configure CoCoSim to use a Docker image of Kind 2:
 
-[![Docker](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/docker.PNG)](http://milner.cs.uiowa.edu/cocosim/docker.mp4)
+[![Docker](https://github.com/coco-team/cocoSim2/blob/master/doc/videos/docker.PNG)](https://coco-team.github.io/cocosim/videos/docker.mp4)
 
 ## Launching
 
